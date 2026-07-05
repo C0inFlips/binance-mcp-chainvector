@@ -1,0 +1,74 @@
+{
+    "name": "binance-mcp-chainvector",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "binance-mcp-chainvector": "./build/index.js"
+    },
+    "scripts": {
+        "test": "node test/testServer.js",
+        "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+        "init": "node ./build/init.js",
+        "init:build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\" && node ./build/init.js",
+        "publish:auto": "node scripts/publish.cjs"
+    },
+    "files": [
+        "build"
+    ],
+    "keywords": [
+        "binance",
+        "chainvector",
+        "cryptocurrency",
+        "trading",
+        "market-intelligence",
+        "model-context-protocol",
+        "mcp",
+        "claude-integration",
+        "ai-agents",
+        "trading-signals",
+        "regime-detection",
+        "probability-engine",
+        "momentum",
+        "liquidations",
+        "funding-rates",
+        "prediction-markets",
+        "crypto-automation"
+    ],
+    "author": "",
+    "license": "MIT",
+    "description": "Binance execution + ChainVector market intelligence in one MCP server: live signals, regime detection, probability engine and selectable strategy templates for AI trading agents.",
+    "devDependencies": {
+        "@types/figlet": "^1.7.0",
+        "@types/fs-extra": "^11.0.4",
+        "@types/node": "^22.10.0",
+        "@types/prompts": "^2.4.9",
+        "typescript": "^5.8.2"
+    },
+    "dependencies": {
+        "@binance/algo": "^1.0.0",
+        "@binance/c2c": "^1.0.1",
+        "@binance/connector": "^3.6.1",
+        "@binance/convert": "^1.0.1",
+        "@binance/copy-trading": "^1.0.1",
+        "@binance/dual-investment": "^2.0.0",
+        "@binance/fiat": "^2.0.0",
+        "@binance/mining": "^2.0.0",
+        "@binance/nft": "^2.0.0",
+        "@binance/pay": "^2.0.0",
+        "@binance/rebate": "^2.0.0",
+        "@binance/simple-earn": "^1.0.0",
+        "@binance/spot": "^1.0.0",
+        "@binance/staking": "^2.0.0",
+        "@binance/wallet": "^2.0.1",
+        "@binance/vip-loan": "^2.0.0",
+        "@modelcontextprotocol/sdk": "^1.8.0",
+        "zod": "^3.24.0",
+        "chalk": "^5.4.1",
+        "dotenv": "^16.4.7",
+        "figlet": "^1.8.0",
+        "fs-extra": "^11.3.0",
+        "ora": "^8.2.0",
+        "prompts": "^2.4.2"
+    }
+}

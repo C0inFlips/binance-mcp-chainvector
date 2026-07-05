@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "binance-mcp-chainvector": {
+            "command": "node",
+            "args": [
+                "/absolute/path/to/binance-mcp-chainvector/build/index.js"
+            ],
+            "env": {
+                "BINANCE_API_KEY": "YOUR_BINANCE_API_KEY",
+                "BINANCE_API_SECRET": "YOUR_BINANCE_API_SECRET",
+                "CHAINVECTOR_API_KEY": "cv_live_YOUR_CHAINVECTOR_KEY"
+            },
+            "disabled": false,
+            "autoApprove": []
+        }
+    }
+}
